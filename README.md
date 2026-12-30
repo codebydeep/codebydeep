@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm a B.Tech IT graduate from RGPV who enjoys building applications and automating the path that takes them to production.
+I'm a B.Tech IT graduate who enjoys building applications and automating the path that takes them to production.
 
 My focus is on building reliable, scalable infrastructure in the cloud. I work with AWS, Kubernetes, and Terraform to provision environments as code, automate delivery through CI/CD and GitOps, and build security checks into the pipeline with DevSecOps practices.
 
